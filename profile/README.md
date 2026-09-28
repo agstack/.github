@@ -23,8 +23,8 @@
 |--------|-------|
 | **Repositories** | 42 |
 | **Combined Stars** | 197 |
-| **Combined Forks** | 93 |
-| **Active Repos** (pushed in last 6 months) | 12 |
+| **Combined Forks** | 94 |
+| **Active Repos** (pushed in last 6 months) | 15 |
 | **Languages** | Python, TypeScript, Jupyter Notebook, JavaScript, Kotlin, SCSS, Java, Dart, Julia |
 
 ---
@@ -55,10 +55,10 @@ Every public repository in the AgStack organisation, organized by domain. Click 
 
 | Repo | Description | Lang | Last Push | Stars |
 |------|-------------|------|-----------|-------|
-| [**inatrace**](https://github.com/agstack/inatrace) | Meta repo -- links backend, frontend, mobile, and blockchain components | -- | 2026-02-23 | 1 |
-| [**inatrace-backend**](https://github.com/agstack/inatrace-backend) | Java/Spring backend for INATrace | Java | 2026-09-18 | 11 |
-| [**inatrace-frontend**](https://github.com/agstack/inatrace-frontend) | Angular frontend for INATrace | TypeScript | 2025-12-24 | 1 |
-| [**inatrace-mobile**](https://github.com/agstack/inatrace-mobile) | Mobile app for farmer data collection | TypeScript | 2025-12-24 | 0 |
+| [**inatrace**](https://github.com/agstack/inatrace) | Meta repo -- links backend, frontend, mobile, and blockchain components | -- | 2026-09-23 | 1 |
+| [**inatrace-backend**](https://github.com/agstack/inatrace-backend) | Java/Spring backend for INATrace | Java | 2026-09-26 | 11 |
+| [**inatrace-frontend**](https://github.com/agstack/inatrace-frontend) | Angular frontend for INATrace | TypeScript | 2026-09-23 | 1 |
+| [**inatrace-mobile**](https://github.com/agstack/inatrace-mobile) | Mobile app for farmer data collection | TypeScript | 2026-09-23 | 0 |
 | [**inatrace-coffee-network**](https://github.com/agstack/inatrace-coffee-network) | Blockchain smart contracts for coffee supply chain | TypeScript | 2025-11-20 | 1 |
 
 ---
@@ -200,6 +200,6 @@ Most AgStack projects are licensed under [Apache 2.0](https://www.apache.org/lic
 
 *AgStack is a [Linux Foundation](https://www.linuxfoundation.org/) project.*
 
-<sub>Catalog generated from the live organisation on 2026-09-21 by <code>scripts/update-profile.py</code>.</sub>
+<sub>Catalog generated from the live organisation on 2026-09-28 by <code>scripts/update-profile.py</code>.</sub>
 
 </div>
